@@ -1,5 +1,5 @@
 <h1 align="center">Ammar Alkhatib</h1>
-<p align="center"><b>Software Test Engineer · Software Quality Assurance</b><br>CRM testing · Test automation · API &amp; SQL · Amman, Jordan · open to Gulf and remote roles</p>
+<p align="center"><b>Software Quality Assurance Engineer</b><br>Web · Mobile · IVR · Chatbots · Test automation · API &amp; SQL · Amman, Jordan · open to Gulf and remote roles</p>
 
 <p align="center">
   <a href="https://ammaralkhatib-qa.github.io"><img src="https://img.shields.io/badge/Portfolio-ammaralkhatib-qa.github.io-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
@@ -9,7 +9,7 @@
 
 ## About
 
-I am a Software Test Engineer focused on **CRM testing**: system integration testing (SIT) of CRM systems, from the customer and account lifecycle to sales orders, billing integration and roles. I also test web, mobile, IVR and chatbot products, with API checks and SQL data validation.
+I am a Software Quality Assurance Engineer working across the full testing lifecycle: web and mobile applications (iOS and Android), IVR systems and AI chatbots, plus the CRM and back-end systems behind them, with API checks in Postman and SQL data validation.
 I build clean, readable automation with Playwright and Selenium, and I test with generative AI as a design helper, with a human reviewing every result.
 My repositories below run against public practice sites only, and every result in them comes from a real run.
 
@@ -23,15 +23,16 @@ My repositories below run against public practice sites only, and every result i
 
 | Area | Project | What it shows |
 | --- | --- | --- |
-| **CRM testing** | [crm-testing-suite](https://github.com/ammaralkhatib-qa/crm-testing-suite) | 45 documented SIT test cases and 36 Playwright tests (UI, REST API and consistency between them) on the public EspoCRM demo. |
+
 | Automation | [playwright-e2e-framework](https://github.com/ammaralkhatib-qa/playwright-e2e-framework) | Playwright + TypeScript framework: 58 tests across UI, API and accessibility, with CI reports. |
 | Automation | [selenium-pytest-framework](https://github.com/ammaralkhatib-qa/selenium-pytest-framework) | Selenium + Python + pytest: alerts, iframes, windows, drag and drop, upload. |
 | Automation | [bdd-playwright-cucumber](https://github.com/ammaralkhatib-qa/bdd-playwright-cucumber) | 52 Gherkin scenarios run by Playwright, with Cucumber and Playwright reports. |
-| Automation | [mobile-testing-appium](https://github.com/ammaralkhatib-qa/mobile-testing-appium) | Android tests with Appium 2, WebdriverIO and TypeScript (CI is being fixed). |
+| Automation | [mobile-testing-appium](https://github.com/ammaralkhatib-qa/mobile-testing-appium) | Android tests with Appium 2, WebdriverIO and TypeScript (25/25 tests pass on an emulator in CI). |
 | API & data | [api-testing-postman](https://github.com/ammaralkhatib-qa/api-testing-postman) | Postman collection run by Newman: 65 requests, 345 assertions, data-driven. |
 | API & data | [sql-data-validation](https://github.com/ammaralkhatib-qa/sql-data-validation) | 19 SQL checks for integrity, reconciliation and business rules, proved against injected defects. |
 | Manual & process | [manual-testing-case-study](https://github.com/ammaralkhatib-qa/manual-testing-case-study) | 41 cases executed, 8 defects, 13 requirements traced, with a release recommendation. |
 | Manual & process | [qa-playbook](https://github.com/ammaralkhatib-qa/qa-playbook) | QA handbook as a documentation site: [live here](https://ammaralkhatib-qa.github.io/qa-playbook/). |
+| CRM testing | [crm-testing-suite](https://github.com/ammaralkhatib-qa/crm-testing-suite) | 45 documented SIT test cases and 36 Playwright tests (UI, REST API and consistency between them) on the public EspoCRM demo. |
 | AI & chatbots | [testing-with-generative-ai](https://github.com/ammaralkhatib-qa/testing-with-generative-ai) | An LLM drafts 41 test cases, every one reviewed on the live site. |
 | AI & chatbots | [conversational-ai-testing](https://github.com/ammaralkhatib-qa/conversational-ai-testing) | Chatbot testing: intent accuracy, multi-turn flows and guardrails for a bilingual bot. |
 ## Tech stack
@@ -54,4 +55,4 @@ My repositories below run against public practice sites only, and every result i
 
 ## Let's talk
 
-Hiring for software testing, CRM testing or QA automation? Message me on [LinkedIn](https://www.linkedin.com/in/ammaral), send an [e-mail](mailto:ammaralkhatib004@gmail.com), or look around the [portfolio](https://ammaralkhatib-qa.github.io).
+Hiring for software quality assurance, software testing or QA automation? Message me on [LinkedIn](https://www.linkedin.com/in/ammaral), send an [e-mail](mailto:ammaralkhatib004@gmail.com), or look around the [portfolio](https://ammaralkhatib-qa.github.io).
