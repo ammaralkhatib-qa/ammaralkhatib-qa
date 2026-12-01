@@ -16,7 +16,7 @@ My repositories below run against public practice sites only, and every result i
 ## Currently
 
 - Working as a **QA Engineer** in Jordan (SIT, regression, exploratory, API and data validation).
-- Studying for the **ISTQB CT-GenAI** certification (already holding ISTQB CTFL 4.0.1).
+- **ISTQB certified:** CTFL 4.0.1 and CT-GenAI (Testing with Generative AI).
 - Growing this portfolio: [ammaralkhatib-qa.github.io](https://ammaralkhatib-qa.github.io) shows every repo with a live GitHub Actions status.
 
 ## Projects
