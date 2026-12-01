@@ -10,12 +10,12 @@
 ## About
 
 I am a Software Quality Assurance Engineer working across the full testing lifecycle: web and mobile applications (iOS and Android), IVR systems and AI chatbots, plus the CRM and back-end systems behind them, with API checks in Postman and SQL data validation.
-I build clean, readable automation with Playwright and Selenium, and I test with generative AI as a design helper, with a human reviewing every result.
+I build clean, readable automation with Playwright and Selenium, test AI chatbots and RAG answers (accuracy, groundedness, hallucinations, guardrails), and use generative AI as a test design helper, with a human reviewing every result.
 My repositories below run against public practice sites only, and every result in them comes from a real run.
 
 ## Currently
 
-- Working as a **QA Engineer** in Jordan (SIT, regression, exploratory, API and data validation).
+- Working in **Quality Assurance** at a telecom operator in Jordan: SIT, regression and exploratory testing, Playwright/Selenium automation of repetitive flows, AI chatbot and RAG testing, API and SQL validation.
 - **ISTQB certified:** CTFL 4.0.1 and CT-GenAI (Testing with Generative AI).
 - Growing this portfolio: [ammaralkhatib-qa.github.io](https://ammaralkhatib-qa.github.io) shows every repo with a live GitHub Actions status.
 
